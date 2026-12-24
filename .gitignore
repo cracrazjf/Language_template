@@ -1,7 +1,10 @@
-# Track only the contents of src/
+# Track only the contents of src/ and data/ACL/
 *
 !.gitignore
 !src/
 !src/**
+!data/
+!data/ACL/
+!data/ACL/**
 *.pyc
 __pycache__/
